@@ -155,7 +155,3 @@ src/main/java/com/example/demo/
 ```
 
 ---
-
-## License
-
-This scaffold tool is free to use, modify, or redistribute.
